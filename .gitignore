@@ -1,0 +1,12 @@
+# React
+/frontend/node_modules
+/frontend/dist
+/frontend/build
+
+# Laravel
+/backend/vendor
+/backend/storage
+/backend/.env
+
+# General
+.DS_Store
